@@ -2,7 +2,7 @@
 
 ## Brewly v1.0
 
-**Launch date:** 1 December 2026
+**Launch date:** 15 January 2027
 **Headline:** Fresh local coffee, every month
 
 ### What's new
