@@ -40,9 +40,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 4 — Local roaster (supplier side)
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: Local roaster
+- I want to: consumer buy my beans
+- So that: I can get paid
 
 ### Story 5 — Coffee enthusiast
 
