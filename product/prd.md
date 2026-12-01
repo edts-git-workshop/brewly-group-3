@@ -22,9 +22,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 1 — First-time subscriber
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: child
+- I want to: subscribe netflix
+- So that: i will be happy
 
 ### Story 2 — Busy professional
 
@@ -34,15 +34,15 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 3 — Gift buyer
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: Gift Buyer
+- I want to: easily find an interesting gift to buy 
+- So that: i dont have to spend too much time on searching it
 
 ### Story 4 — Local roaster (supplier side)
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: Local roaster
+- I want to: consumer buy my beans
+- So that: I can get paid
 
 ### Story 5 — Coffee enthusiast
 
