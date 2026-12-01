@@ -1,6 +1,6 @@
 # PRD — Brewly v1.0
 
-**Status:** Draft
+**Status:** In review (CEO requested changes)
 **Owner:** Brewly product team
 
 ## 1. Problem
@@ -60,3 +60,12 @@ In Act 3, fill in only your own story — leave the others alone.
 
 - Do we support pausing a subscription, or only cancelling?
 - Which payment methods are must-have at launch?
+
+## 6. Compliance & data privacy
+
+_Added by the CEO after the board meeting._
+
+- We store customer addresses and phone numbers: comply with Indonesia's
+  Personal Data Protection Law (UU PDP) before launch.
+- Customers must be able to export and delete their data on request.
+- Legal must review the subscription terms before launch.
