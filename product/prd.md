@@ -22,9 +22,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 1 — First-time subscriber
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: child
+- I want to: subscribe netflix
+- So that: i will be happy
 
 ### Story 2 — Busy professional
 
