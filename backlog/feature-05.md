@@ -1,7 +1,7 @@
 # Feature 05 — Referral program
 
-**Owner:** _TBD (member 5)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Kalyana (member 5)_
+**Priority:** Should (Must / Should / Could)_
 
 ## Problem
 
@@ -9,8 +9,8 @@ Our happiest subscribers recommend Brewly to friends, but we give them no reason
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+Giving referral programs combined with brief handbook about how to use Brewly so our happiest subscribers can craft a compelling stories on the social medias and attract new subs.
 
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+New members through referrals are increasing
