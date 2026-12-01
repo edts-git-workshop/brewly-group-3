@@ -1,7 +1,7 @@
 # Feature 04 — Brewing guides
 
-**Owner:** _TBD (member 4)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Felicia
+**Priority:** Must
 
 ## Problem
 
@@ -9,8 +9,8 @@ New subscribers receive specialty beans but don't know how to brew them well, an
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+Make an onboarding program for new subscribers to help them understand how to brew coffee. The onboarding program will start automatically after subscriber successfully paid the subscription.
 
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+Completed the onboarding program.
