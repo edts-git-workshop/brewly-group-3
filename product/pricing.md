@@ -9,7 +9,7 @@
 
 ## Discounts
 
-Annual plan: not offered yet
+Annual plan: pay 10 months, get 12
 
 ## Notes
 
