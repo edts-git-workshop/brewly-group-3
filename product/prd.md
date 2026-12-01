@@ -28,9 +28,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 2 — Busy professional
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: user
+- I want to: be a busy professional
+- So that: I can be rich
 
 ### Story 3 — Gift buyer
 
