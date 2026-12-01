@@ -2,8 +2,8 @@
 
 ## Brewly v1.0
 
-**Launch date:** TBD
-**Headline:** Indonesia's #1 coffee subscription
+**Launch date:** 1 December 2026
+**Headline:** Fresh local coffee, every month
 
 ### What's new
 
