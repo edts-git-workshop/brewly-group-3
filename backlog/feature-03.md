@@ -1,16 +1,17 @@
-# Feature 03 — Roaster profiles
+# Feature 03 — GitHub PM
 
-**Owner:** _TBD (member 3)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Nabila
+**Priority:** MUSTTT
 
 ## Problem
 
-Subscribers don't know who roasted their beans, so they feel no connection to the local roasters we promote.
+my github doesnt work T__T
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+1. ask claude
+2. if still got issue, go to infra team to solve the issue
 
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+nabila can git clone, git pull, git push etc to the github.com
