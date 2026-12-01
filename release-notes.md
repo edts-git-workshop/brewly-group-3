@@ -2,7 +2,7 @@
 
 ## Brewly v1.0
 
-**Launch date:** TBD
+**Launch date:** 15 January 2027
 **Headline:** TBD
 
 ### What's new
