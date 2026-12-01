@@ -1,7 +1,7 @@
 # Feature 02 — Gift subscriptions
 
-**Owner:** _TBD (member 2)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Afira
+**Priority:** Must
 
 ## Problem
 
@@ -9,8 +9,8 @@ People want to give Brewly as a present, but today a subscription can only be bo
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+Gift subscriptions feature where they can buy product or gift vouchers for other people. User buy product/vouchers and then send it through other people's email or delivery address.
 
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+- How many people use gift subscription feature
